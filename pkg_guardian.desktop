@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=PackageGuardian
+Comment=Safe Ubuntu Package Manager — Analyze and manage installed packages
+Exec=python3 /opt/pkg_guardian/main.py
+Icon=system-software-install
+Terminal=false
+Categories=System;PackageManager;GTK;
+Keywords=package;apt;dpkg;ubuntu;manager;
+StartupNotify=true
+StartupWMClass=PackageGuardian

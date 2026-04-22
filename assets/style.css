@@ -1,0 +1,395 @@
+/* PackageGuardian — GTK CSS Theme
+   Dark industrial/utilitarian aesthetic with sharp color accents
+   Font: System monospace + Cantarell
+*/
+
+/* ===== GLOBAL ===== */
+* {
+    -gtk-icon-style: regular;
+}
+
+window {
+    background-color: #0f1117;
+    color: #e2e8f0;
+    font-family: Cantarell, Ubuntu, sans-serif;
+    font-size: 13px;
+}
+
+/* ===== HEADER ===== */
+.app-header {
+    background-color: #1a1f2e;
+    border-bottom: 2px solid #2d3748;
+    padding: 12px 0px;
+    min-height: 56px;
+}
+
+.app-title {
+    font-size: 18px;
+    font-weight: bold;
+    color: #63b3ed;
+    font-family: Cantarell, Ubuntu, sans-serif;
+}
+
+.app-subtitle {
+    font-size: 13px;
+    color: #4a5568;
+}
+
+.header-btn {
+    background-color: #2d3748;
+    color: #e2e8f0;
+    border: 1px solid #4a5568;
+    border-radius: 6px;
+    padding: 6px 16px;
+    font-size: 13px;
+    
+}
+
+.header-btn:hover {
+    background-color: #4a5568;
+}
+
+.header-btn-accent {
+    background-color: #2b6cb0;
+    color: white;
+    border: 1px solid #3182ce;
+    border-radius: 6px;
+    padding: 6px 16px;
+    font-size: 13px;
+    font-weight: bold;
+    
+}
+
+.header-btn-accent:hover {
+    background-color: #3182ce;
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar {
+    background-color: #141825;
+    border-bottom: 1px solid #2d3748;
+    padding: 4px 0;
+}
+
+.cat-btn {
+    background-color: transparent;
+    color: #718096;
+    border: none;
+    border-bottom: 3px solid transparent;
+    border-radius: 0;
+    padding: 8px 4px;
+    font-size: 11px;
+    
+}
+
+.cat-btn:hover {
+    background-color: #1e2535;
+    color: #e2e8f0;
+}
+
+.cat-btn:checked,
+.cat-btn:active {
+    background-color: #1e2535;
+    color: #63b3ed;
+    border-bottom-color: #63b3ed;
+}
+
+.cat-icon {
+    font-size: 16px;
+}
+
+.cat-text {
+    font-size: 10px;
+    font-weight: bold;
+}
+
+/* ===== SEARCH ===== */
+.search-bar {
+    background-color: #1a1f2e;
+    border-bottom: 1px solid #2d3748;
+}
+
+.search-entry {
+    background-color: #2d3748;
+    color: #e2e8f0;
+    border: 1px solid #4a5568;
+    border-radius: 6px;
+    padding: 6px 10px;
+    font-size: 13px;
+    caret-color: #63b3ed;
+}
+
+.search-entry:focus {
+    border-color: #63b3ed;
+}
+
+/* ===== PACKAGE LIST ===== */
+.pkg-list {
+    background-color: #141825;
+    color: #e2e8f0;
+    font-size: 12px;
+}
+
+.pkg-list header button {
+    background-color: #1a1f2e;
+    color: #718096;
+    border-bottom: 1px solid #2d3748;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+treeview row:selected {
+    background-color: #2b4a6f;
+    color: #e2e8f0;
+}
+
+treeview row:hover {
+    background-color: #1e2535;
+}
+
+/* ===== DETAIL PANEL ===== */
+.detail-panel {
+    background-color: #0f1117;
+}
+
+.pkg-header {
+    background-color: #1a1f2e;
+    border-bottom: 1px solid #2d3748;
+    border-radius: 0;
+}
+
+.pkg-description {
+    color: #718096;
+    font-size: 12px;
+}
+
+.section-header {
+    color: #63b3ed;
+    font-size: 13px;
+    font-weight: bold;
+    border-bottom: 1px solid #2d3748;
+    padding-bottom: 4px;
+    margin-top: 8px;
+}
+
+.info-grid {
+    background-color: #1a1f2e;
+    border-radius: 8px;
+    padding: 12px;
+    border: 1px solid #2d3748;
+}
+
+.dep-chip {
+    background-color: #2d3748;
+    color: #63b3ed;
+    border-radius: 4px;
+    padding: 2px 8px;
+    font-family: monospace;
+    font-size: 11px;
+    margin: 2px;
+    border: 1px solid #4a5568;
+}
+
+.rdep-chip {
+    background-color: #3d2a1a;
+    color: #f6ad55;
+    border-radius: 4px;
+    padding: 2px 8px;
+    font-family: monospace;
+    font-size: 11px;
+    margin: 2px;
+    border: 1px solid #d69e2e;
+}
+
+.muted-label {
+    color: #718096;
+    font-size: 12px;
+}
+
+.empty-title {
+    font-size: 18px;
+    color: #4a5568;
+    font-weight: bold;
+}
+
+.empty-sub {
+    font-size: 13px;
+    color: #2d3748;
+}
+
+/* ===== RISK BADGES ===== */
+.risk-badge-low {
+    background-color: #276749;
+    color: white;
+    border-radius: 4px;
+    padding: 4px 10px;
+    font-weight: bold;
+    font-size: 11px;
+}
+
+.risk-badge-medium {
+    background-color: #975a16;
+    color: white;
+    border-radius: 4px;
+    padding: 4px 10px;
+    font-weight: bold;
+    font-size: 11px;
+}
+
+.risk-badge-high {
+    background-color: #c53030;
+    color: white;
+    border-radius: 4px;
+    padding: 4px 10px;
+    font-weight: bold;
+    font-size: 11px;
+}
+
+/* ===== SIMULATION ===== */
+.sim-btn {
+    background-color: #1a365d;
+    color: #63b3ed;
+    border: 1px solid #2b6cb0;
+    border-radius: 6px;
+    padding: 8px 20px;
+    font-weight: bold;
+    
+}
+
+.sim-btn:hover {
+    background-color: #2b6cb0;
+    color: white;
+}
+
+.risk-result-box {
+    background-color: #1a1f2e;
+    border-radius: 8px;
+    border-left: 4px solid #63b3ed;
+    padding: 12px;
+}
+
+/* ===== ACTION BUTTONS ===== */
+.action-btn {
+    background-color: #2d3748;
+    color: #e2e8f0;
+    border: 1px solid #4a5568;
+    border-radius: 6px;
+    padding: 8px 20px;
+    font-size: 13px;
+    
+}
+
+.action-btn:hover {
+    background-color: #4a5568;
+}
+
+.uninstall-btn {
+    background-color: #742a2a;
+    color: #feb2b2;
+    border: 1px solid #c53030;
+    border-radius: 6px;
+    padding: 8px 20px;
+    font-size: 13px;
+    font-weight: bold;
+    
+}
+
+.uninstall-btn:hover {
+    background-color: #9b2c2c;
+}
+
+/* ===== STATUS BAR ===== */
+.status-bar {
+    background-color: #141825;
+    border-top: 1px solid #2d3748;
+}
+
+.status-text {
+    color: #718096;
+    font-size: 11px;
+}
+
+.status-count {
+    color: #4a5568;
+    font-size: 11px;
+    font-family: monospace;
+}
+
+progressbar trough {
+    background-color: #2d3748;
+    min-height: 4px;
+    border-radius: 2px;
+}
+
+progressbar progress {
+    background-color: #63b3ed;
+    border-radius: 2px;
+}
+
+/* ===== DIALOGS ===== */
+dialog {
+    background-color: #1a1f2e;
+    color: #e2e8f0;
+}
+
+.risk-banner-high {
+    background-color: rgba(197, 48, 48, 0.15);
+    border-left: 4px solid #e53e3e;
+    border-radius: 0;
+}
+
+.risk-banner-medium {
+    background-color: rgba(214, 158, 46, 0.15);
+    border-left: 4px solid #d69e2e;
+    border-radius: 0;
+}
+
+.risk-banner-low {
+    background-color: rgba(56, 161, 105, 0.15);
+    border-left: 4px solid #38a169;
+    border-radius: 0;
+}
+
+.suggestion-card {
+    background-color: #141825;
+    border-radius: 8px;
+    border: 1px solid #2d3748;
+}
+
+.cmd-entry {
+    background-color: #141825;
+    color: #68d391;
+    font-family: monospace;
+    font-size: 12px;
+    border: 1px solid #276749;
+    border-radius: 6px;
+    padding: 6px 12px;
+}
+
+/* ===== DEP TREE ===== */
+.dep-tree-view {
+    background-color: #141825;
+    color: #e2e8f0;
+    font-family: monospace;
+    font-size: 12px;
+}
+
+/* ===== SCROLLBARS ===== */
+scrollbar {
+    background-color: #0f1117;
+}
+
+scrollbar trough {
+    background-color: #1a1f2e;
+}
+
+scrollbar slider {
+    background-color: #4a5568;
+    border-radius: 4px;
+    min-width: 6px;
+    min-height: 6px;
+}
+
+scrollbar slider:hover {
+    background-color: #718096;
+}
